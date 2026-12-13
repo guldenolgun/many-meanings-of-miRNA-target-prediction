@@ -1,0 +1,43 @@
+study_order,study,stochastic_negatives,experiment_derived_negatives,unseen_mirna_family,unseen_target,distinct_experimental_source
+1,MiRTDL,comparator_only,reported,not_established,not_established,not_established
+2,deepTarget,reported,not_established,not_established,not_established,not_established
+3,DeepMirTar,reported,not_established,not_established,not_established,positive_only
+4,miRAW,not_established,reported,qualified_unclear,not_established,reported
+5,microCLIP,not_established,reported,not_established,not_established,reported
+6,mCADET,not_applicable,not_applicable,not_established,not_established,not_established
+7,Tiresias,not_applicable,not_applicable,not_established,not_established,not_established
+8,Giansanti et al.,reported,not_established,not_established,not_established,not_established
+9,mirLSTM,reported,reported,not_established,not_established,not_established
+10,Zheng et al.,reported,reported,not_established,not_established,qualified_unclear
+11,Lee (2020),not_established,reported,not_established,not_established,not_established
+12,miTarDigger,reported,not_established,not_established,not_established,not_established
+13,miTAR,reported,reported,not_established,not_established,positive_only
+14,SG-LSTM-FRAME,not_established,not_established,not_established,not_established,not_established
+15,TargetNet,not_established,reported,reported,not_established,reported
+16,Word2Vec-BiLSTM,reported,reported,not_established,not_established,qualified_unclear
+17,miRBind,reported,not_established,not_established,not_established,reported
+18,DMISO,qualified_unclear,not_established,not_established,not_established,reported
+19,GraphTar,reported,reported,not_established,not_established,not_established
+20,Fabiano & Recamonde-Mendoza,reported,not_established,not_established,not_established,not_established
+21,Hadad et al.,reported,not_established,reported,not_established,reported
+22,TEC-miTarget,reported,reported,not_established,not_established,positive_only
+23,Mimosa,not_established,reported,not_established,not_established,not_established
+24,miTDS,not_established,reported,not_established,not_established,not_established
+25,Gra-CRC-miRTar,reported,not_established,not_established,not_established,qualified_unclear
+26,MiRGraph,not_established,not_established,qualified_unclear,not_established,not_established
+27,BPPI,reported,not_established,reported,not_established,not_established
+28,DeepmiRNATar,reported,reported,not_established,not_established,positive_only
+29,GRMMI,reported,not_established,not_established,not_established,not_established
+30,microT-CNN,not_established,reported,not_established,not_established,reported
+31,miCGR,not_established,reported,reported,reported,not_established
+32,MJnet,not_established,reported,not_established,not_established,not_established
+33,MINN,reported,reported,not_established,not_established,qualified_unclear
+34,DPAT,not_established,reported,not_established,not_established,not_established
+35,MiRformer,reported,not_established,reported,not_established,reported
+36,GTMIT,qualified_unclear,qualified_unclear,not_established,not_established,positive_only
+37,GIN-CRC-Pareto,reported,not_established,not_established,not_established,qualified_unclear
+38,DAGFN,not_established,reported,not_established,not_established,reported
+39,SARGE,not_established,not_established,not_established,not_established,not_established
+40,DeepExoMir,reported,not_established,reported,qualified_unclear,not_established
+41,misoTar,qualified_unclear,reported,not_established,not_established,reported
+42,miRBind2,reported,reported,reported,not_established,reported

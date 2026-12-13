@@ -1,0 +1,43 @@
+study,citation_key,response_role,other_endpoint,explanation,model_specific_explanation,sequence_perturbation,known_interaction_graph,entity_holdout,distinct_experimental_source
+MiRTDL,cheng2016mirtdl,not_established,not_separately_coded,feature_ablation,0,0,0,0,not_established
+deepTarget,lee2016deeptarget,not_established,not_separately_coded,activation,1,0,0,0,not_established
+DeepMirTar,wen2018deepmirtar,not_established,not_separately_coded,comparator_and_feature_ablation,0,0,0,0,positive_only
+miRAW,pla2018miraw,evaluation_only,not_separately_coded,not_established,0,0,0,0,reported
+microCLIP,paraskevopoulou2018microclip,response_informed_training_and_evaluation,not_separately_coded,not_established,0,0,0,0,reported
+mCADET,chen2018discovering,not_established,observational_expression_inference,not_established,0,0,0,0,not_established
+Tiresias,koo2018tiresias,not_established,observational_expression_inference,not_established,0,0,0,0,not_established
+Giansanti et al.,giansanti2019comparing,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+mirLSTM,paker2019mirlstm,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+Zheng et al.,zheng2020cnnInteraction,not_established,not_separately_coded,not_established,0,0,0,0,qualified_unclear
+Lee (2020),lee2020experimentalNegative,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+miTarDigger,yan2020mitardigger,not_established,not_separately_coded,comparator,0,0,0,0,not_established
+miTAR,gu2021mitar,not_established,not_separately_coded,not_established,0,0,0,0,positive_only
+SG-LSTM-FRAME,xie2021sg,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+TargetNet,min2022targetnet,evaluation_only,not_separately_coded,not_established,0,0,0,1,reported
+Word2Vec-BiLSTM,sun2022word2vecbilstm,not_established,not_separately_coded,not_established,0,0,0,0,qualified_unclear
+miRBind,klimentova2022mirbind,not_established,not_separately_coded,not_established,0,0,0,0,reported
+DMISO,DMISO,not_established,not_separately_coded,kernel_and_sequence_perturbation,1,1,0,0,reported
+GraphTar,przybyszewski2023graphtar,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+Fabiano & Recamonde-Mendoza,vianna2023prediction,not_established,not_separately_coded,not_established,0,0,1,0,not_established
+Hadad et al.,hadad2024empowering,not_established,not_separately_coded,SHAP,1,0,0,1,reported
+TEC-miTarget,yang2024tecmirTarget,not_established,not_separately_coded,interaction_map,1,0,0,0,positive_only
+Mimosa,bi2024mimosa,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+miTDS,zhang2024mitds,not_established,not_separately_coded,not_established,0,0,0,0,not_established
+Gra-CRC-miRTar,yin2024graCRCmiRTar,not_established,not_separately_coded,embedding_visualization,0,0,0,0,qualified_unclear
+MiRGraph,mirgraph2024,continuous_response_regression,not_separately_coded,not_established,0,0,1,0,not_established
+BPPI,mohebbi2024beyond,not_established,not_separately_coded,not_established,0,0,0,1,not_established
+DeepmiRNATar,peng2024deepmirnatar,not_established,not_separately_coded,not_established,0,0,0,0,positive_only
+GRMMI,shi2025grmmi,not_established,not_separately_coded,not_established,0,0,1,0,not_established
+microT-CNN,zacharopoulou2025microtcnn,response_informed_training_and_evaluation,not_separately_coded,not_established,0,0,0,0,reported
+miCGR,wu2025micgr,not_established,not_separately_coded,SHAP,1,0,0,1,not_established
+MJnet,yu2025mjnet,not_established,not_separately_coded,attention,1,0,0,0,not_established
+MINN,MINN,not_established,not_separately_coded,auxiliary_model,0,0,0,0,qualified_unclear
+DPAT,xu2025dpat,not_established,not_separately_coded,qualified,0,0,0,0,not_established
+MiRformer,gu2025mirformer,not_established,cleavage_site_prediction,attention_and_sequence_perturbation,1,1,0,1,reported
+GTMIT,li2026personalized,not_established,not_separately_coded,not_established,0,0,0,0,positive_only
+GIN-CRC-Pareto,li2026gin,not_established,not_separately_coded,not_established,0,0,0,0,qualified_unclear
+DAGFN,dagfn2026,evaluation_only,not_separately_coded,embedding_visualization,0,0,0,0,reported
+SARGE,sarge2026,not_established,not_separately_coded,not_established,0,0,1,0,not_established
+DeepExoMir,deepexomir2026,not_established,not_separately_coded,attention,1,0,0,1,not_established
+misoTar,misotar2026,not_established,not_separately_coded,sequence_perturbation,1,1,0,0,reported
+miRBind2,mirbind2_2026,continuous_response_regression,not_separately_coded,SHAP,1,0,0,1,reported

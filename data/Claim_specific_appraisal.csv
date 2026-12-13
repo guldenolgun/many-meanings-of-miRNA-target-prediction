@@ -1,0 +1,13 @@
+study,criterion,assessment,source_location,rationale
+Fabiano & Recamonde-Mendoza,graph_edge_exclusion,documented,"Sec. 3.2; Table 1","EdgeSplitter and reduced training/validation/test subgraphs; evidence of edge-removal procedure, not proof that all derived features are leakage-free."
+MiRGraph,graph_edge_exclusion,qualified,"Sec. III-A; scenarios 1 and 2","Complete heterogeneous information network retained in both scenarios; exclusion of held-out interaction information from graph representation not established."
+GRMMI,graph_edge_exclusion,not_established,"GraRep method; 5-fold CV; Table 4","Known interactions define adjacency matrix; fold-specific reconstruction of embeddings not established."
+SARGE,graph_edge_exclusion,not_established,"Sec. 2.3; Eq. 14; Sec. 3","Known interaction matrix defines message-passing graph; fold-specific reconstruction not established."
+MiRGraph,response_regression_endpoint,documented,"Sec. III-A; Fig. 5","Continuous experimentally measured LFC used for regression and evaluation."
+miRBind2,response_regression_endpoint,documented,"Sec. 2.2; Table 3","Measured mRNA log2 fold-change regression and evaluation."
+MiRGraph,response_experiment_holdout,qualified,"Sec. III-A","Random 90/10 LFC record split; experiment-level separation not demonstrated."
+miRBind2,response_experiment_holdout,not_established,"Sec. 2.2.1","Separate training and test collections described but both originate from Agarwal et al. (2015); disjoint perturbation experiments not established."
+DMISO,isomir_specific_evaluation,documented,"Results; Supplementary Table S5","Evaluation stratified by isomiR types on CLASH and CLEAR-CLIP; supports isoform-specific binding classification, not differential repression."
+misoTar,isomir_specific_evaluation,documented,"Results; Supplementary Table S4","Held-out test divided into canonical-miRNA and isomiR subsets; supports isoform-specific interaction classification, not differential repression."
+mCADET,observational_regulation_intervention,not_established,"Methods; Results; Fig. 3; Table 3","TCGA observational expression inference; curated/literature interaction comparisons do not directly test estimated context-specific effects under intervention."
+Tiresias,observational_regulation_intervention,not_established,"Human breast cancer evaluation; Fig. 6","Simulation and curated target comparisons; no direct perturbation-response test of inferred context-specific regulation established."
